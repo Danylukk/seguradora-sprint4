@@ -1,0 +1,17 @@
+# Arquivos e diretórios a serem ignorados pelo Git
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+htmlcov/
+.coverage
+pytest_cache/
+build/
+dist/
+.idea/
+.vscode/
+*.egg-info/
+*.log
+*.tmp

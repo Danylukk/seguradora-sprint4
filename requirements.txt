@@ -1,0 +1,11 @@
+# Requisitos do projeto
+sqlalchemy
+pymysql
+pymongo
+pytest
+pytest-cov
+black
+flake8
+isort
+mongomock
+python-dotenv
